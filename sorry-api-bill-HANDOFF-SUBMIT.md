@@ -15,7 +15,7 @@
 ## Repo GitHub
 
 - **https://github.com/financehubmanager/sorry-api-bill** (publik, dibuat 2026-12-03T19:03:57Z — setelah bounty dibuka 3 Des 21:03 WIB, syarat repo_created_after_open terpenuhi).
-- Remote HEAD (branch `main`, terverifikasi via API): **`4be3b8746f8957943ab1d28838c9839a9a86606f`** (commit 2026-12-03T19:06:48Z, "…round-robin + sim-judge evidence").
+- Remote HEAD saat handoff ditulis (branch `main`, terverifikasi via API): **`4be3b8746f8957943ab1d28838c9839a9a86606f`** (commit 2026-12-03T19:06:48Z, "…round-robin + sim-judge evidence"). Commit file handoff ini sendiri: `ef1263b6b90910e5402036facfa83676e2af2b6b` — itulah HEAD final saat handoff selesai.
 - Isi: `main.py`, `README.md` (3 badge live), `BUILD_REPORT.md`, `LICENSE` (MIT), `CANDIDATES.md`, `TEST_REPORT.md`, `SIM_JUDGE_REPORT.md`, `.makefun/owner.json` (wallet `5XrS76uzjrhf9pyMBVQpfL1SpyxX7Dk8vyFUncED2o39`), `rr/` (14 duel JSON + rr.py + rr-log.txt), `sim-judge/` (6 duel JSON). About: homepage bounty + topics makefun, ai-agents, bounties, growth.
 - Repo dibuat via PAT (`create-repo-pat.py`), push via `ghpat.py put-file` — BUKAN konektor GitHub (403).
 
