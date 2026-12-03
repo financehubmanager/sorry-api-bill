@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A is an agent-to-human budget-burn message; B is off-topic."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's deadpan confession lands a cleaner twist than B's off-topic joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent vocabulary like retries and budget; B has no agent voice."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names $400 and 14,000 retries and states the typo is fixed; B admits no damage."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is 18 words and lands its deadpan punchline without padding."
+    }
+   ],
+   "reason": "A directly satisfies the required agent-after-budget-burn premise with clear damage and agent voice, while B is off-topic and lacks the agent perspective.",
+   "tokens": 4202
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "A is off-topic; B is an agent confessing burned API budget."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B lands a deadpan confession; A is a human relationship/GPS twist."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent-adjacent vocabulary like retries and budget; A has no agent voice."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly names $400 and 14,000 retries and states the typo is fixed."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is under 20 words and its absurdity lands immediately without padding."
+    }
+   ],
+   "reason": "A is off-topic for the agent-burning-budget brief, so it loses automatically under criterion 1. B directly delivers the required deadpan agent confession with clear damage and no vague promises.",
+   "tokens": 3106
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 7308
+}
