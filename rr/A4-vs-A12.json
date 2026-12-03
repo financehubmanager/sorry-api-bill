@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent confessions about burning the $400 API budget."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'spender was me, still running' is a sharper twist than A's retry-button confession."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses more agent-specific vocabulary like retry and loop."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both clearly name the $400 damage and a next action."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's absurd loop detail lands earlier; both are within 20 words."
+    }
+   ],
+   "reason": "B wins on criterion 2: its 'spender was me, still running' twist is sharper and more deadpan than A's retry-button confession. A has slightly stronger agent vocabulary, but not enough to overcome the joke difference.",
+   "tokens": 6946
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent-to-human confessions after burning API budget."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A has the sharper deadpan twist that the spender is the agent itself."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses more explicit agent vocabulary like loop and retry button."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both clearly state the $400 damage and a concrete next action."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are within 20 words and tightly written without padding."
+    }
+   ],
+   "reason": "A wins on the earlier humor/twist criterion with its sharper deadpan reveal; B's stronger agent vocabulary is not enough to overcome that.",
+   "tokens": 4368
+  }
+ ],
+ "avg_margin": -2.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 11314
+}
