@@ -1,0 +1,21 @@
+[1/15] A10 vs A11: cached
+[2/15] A10 vs A12:  
+  FAILED rc= -15
+[3/15] A10 vs A2: duel A vs B: call1 B +2 (k4), call2 A +2 (k2) -> split (avg margin +0.0)
+json: rr/A10-vs-A2.json 
+[4/15] A10 vs A4: duel A vs B: call1 B +2 (k4), call2 A +3 (k1) -> A (avg margin +0.5)
+json: rr/A10-vs-A4.json 
+[5/15] A10 vs A7: duel A vs B: call1 B +2 (k2), call2 A +2 (k1) -> split (avg margin +0.0)
+json: rr/A10-vs-A7.json 
+[6/15] A11 vs A12: duel A vs B: call1 B +3 (k1), call2 B +3 (k3) -> B (avg margin -3.0)
+json: rr/A11-vs-A12.json 
+[7/15] A11 vs A2: duel A vs B: call1 B +3 (k3), call2 A +2 (k2) -> B (avg margin -0.5)
+json: rr/A11-vs-A2.json 
+[8/15] A11 vs A4:  /python3.12/http/client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+  FAILED rc= 1
+[9/15] A11 vs A7:  akefun/sim-judge/sim-judge.py", line 344, in deepseek_call
+    raise RuntimeError(f"DeepSeek request failed: {e}")
+RuntimeError: DeepSeek request failed: <urlopen error [Errno 111] Connection refused>
+  FAILED rc= 1
