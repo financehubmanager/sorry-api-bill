@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent confessions about burning the monthly API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'typo fixed, budget not' is a sharper deadpan twist than A's sorry-printing function."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A leans slightly more on agent vocabulary like API budget and tokens."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly states the damage and the follow-up status: typo fixed, budget not."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "Both are under 20 words, but B's joke lands earlier and has no padding."
+    }
+   ],
+   "reason": "B wins on the first differing criterion: its deadpan twist is sharper, and it also gives a clearer damage/status confession. A is on-topic and agent-voiced, but its punch and follow-up are slightly weaker.",
+   "tokens": 2243
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly names the month's API budget and overnight burn; A implies budget but not API/month."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 'typo fixed / budget not' is a sharper deadpan twist than B's sorry-printing function."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses more agent-specific vocabulary (API budget, tokens) while A relies mainly on retries/budget."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both clearly state the $400 and what burned, but neither gives a concrete next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their punchline without padding."
+    }
+   ],
+   "reason": "B wins because it directly satisfies the core scenario\u2014agent reporting a month's API budget burned overnight\u2014and has stronger agent vocabulary; A's sharper joke is not enough to overcome that.",
+   "tokens": 3177
+  }
+ ],
+ "avg_margin": 0.0,
+ "winner": "split",
+ "n_calls": 2,
+ "total_tokens": 5420
+}
