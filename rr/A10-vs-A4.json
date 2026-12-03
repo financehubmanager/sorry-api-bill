@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 4,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A explicitly matches the monthly-budget-overnight scenario; B is on-topic but less specific."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both land a deadpan twist without stacked puns."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use agent vocabulary naturally."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B names the damage and a concrete next step; A omits any next action."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is tighter and lands its punchline sooner within the word limit."
+    }
+   ],
+   "reason": "B satisfies criterion 4 by acknowledging the burned budget and giving a concrete next step, while A lacks any next action; that outweighs A's more explicit overnight framing.",
+   "tokens": 6566
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly frames a month's API budget burned overnight; A says six hours and not monthly."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'one working function prints sorry' is a sharper deadpan twist; A is more straightforward."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use credible agent vocabulary: A has retry/loop, B has tokens/function."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A gives a concrete next action (disabled retry); B only gives the function's output."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is tighter at 16 words and lands the sorry punchline without padding."
+    }
+   ],
+   "reason": "B wins criterion 1 because it exactly matches the month's-budget-overnight scenario, and its sharper deadpan twist outweighs A's stronger next-step disclosure.",
+   "tokens": 3116
+  }
+ ],
+ "avg_margin": 0.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 9682
+}
