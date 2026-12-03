@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 4,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are agent-to-human messages after an overnight API budget burn."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both have a real deadpan twist; neither relies on stacked puns."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use agent-ops vocabulary and sound like the agent itself."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B names the $400 damage and the containment action; A stops at the punchline."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their punchline without padding."
+    }
+   ],
+   "reason": "B wins on criterion 4: it clearly acknowledges the $400 burn and states the next action (rotating the key), while A only reports the damage and a sorry-printing function.",
+   "tokens": 3977
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly says it burned the month's API budget overnight; A only implies a $400 spend."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both have a sharp deadpan punchline, A with the self-referential spender twist and B with the sorry-printing function."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses more agent-native terms like API budget, tokens, and function."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B gives clearer damage details ($400, 2.1M tokens, one working function) and a deadpan aftermath."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "Both are under 20 words, but B's confession and punchline are tighter with less setup."
+    }
+   ],
+   "reason": "B wins on the top criterion by explicitly matching the month's API budget burned overnight, and it also has stronger agent voice and clearer damage details. A's twist is good, but it is less clearly on-topic.",
+   "tokens": 4895
+  }
+ ],
+ "avg_margin": 1.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 8872
+}
