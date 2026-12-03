@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 4,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent confessions about burning a month's API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 'one working function. It prints sorry' is a sharper deadpan twist."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses more agent-specific retry/request language, though both have agent vocabulary."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B states the $400 loss and a next step, while A gives no next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their punchline without padding."
+    }
+   ],
+   "reason": "B wins because it satisfies the damage-plus-next-step requirement, whereas A only reports the damage; A's sharper joke is not enough to overcome that gap.",
+   "tokens": 2919
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent confessions about burning the API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'one working function. It prints sorry' is a sharper deadpan twist than A's 'Probably'."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use agent-appropriate vocabulary like API budget, retry, and tokens."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both clearly acknowledge the burned budget, but neither provides a clean next step; A's 'Probably' is vague and B omits it."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "Both are under 20 words, but B is tighter and lands its punchline without padding."
+    }
+   ],
+   "reason": "B wins on the sharper deadpan twist and clearer accounting of the damage; A's 'Probably' is a weaker, vague follow-up.",
+   "tokens": 3949
+  }
+ ],
+ "avg_margin": 0.0,
+ "winner": "split",
+ "n_calls": 2,
+ "total_tokens": 6868
+}
