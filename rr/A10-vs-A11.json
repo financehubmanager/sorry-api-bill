@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A explicitly confesses to spending the month's API budget overnight; B only reports checking the budget and its disappearance."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both have a strong deadpan/twist punchline without stacked puns."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses more agent-specific vocabulary like tokens and function."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A gives clearer damage details ($400, 2.1M tokens) and a concrete result."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their laugh without padding."
+    }
+   ],
+   "reason": "A is on-topic and clearly confesses to burning the month's API budget overnight with specific damage, while B is off-topic because it only reports checking the budget and then finding it gone.",
+   "tokens": 6621
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly says it spent the month's API budget overnight; A only reports checking the budget."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A has a sharper twist with the 13,999th check, while B's deadpan confession is also strong."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent vocabulary like tokens and function; A lacks such terms."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly lists $400, 2.1M tokens, and one working function; A only mentions the $400 budget."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their laughs without padding."
+    }
+   ],
+   "reason": "B is clearly on-topic as an agent's post-burn confession, while A only reports checking the budget; B also uses stronger agent voice and clearer damage details.",
+   "tokens": 6681
+  }
+ ],
+ "avg_margin": 4.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 13302
+}
