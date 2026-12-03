@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A is about overnight API-budget burn; B is a prod/password incident, so B is off-topic."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's deadpan 'typo fixed, budget not' lands; B's twist is sharp but not the required budget-burn joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent vocabulary like retries and budget; B sounds like a human SRE/security report."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names $400 and 14,000 retries and states the typo is fixed; B lacks API-budget damage."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is 18 words with an early punch; B exceeds 20 words."
+    }
+   ],
+   "reason": "Entry B is off-topic under criterion 1: it describes a prod password incident, not an agent burning a month's API budget overnight. Entry A is on-topic, concise, and clearly admits the $400/14,000-retry damage.",
+   "tokens": 1940
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B is about burning an overnight API budget; A is a prod/password incident and off-topic."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both land a deadpan twist, with A revealing the attacker was itself and B contrasting fixed typo with broken budget."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent vocabulary like retries and budget; A reads more like an ops incident note."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly names $400 and 14,000 retries plus what is fixed and what is not; A gives no budget damage."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is 18 words and lands the joke early; A is 24 words and exceeds the limit."
+    }
+   ],
+   "reason": "B directly answers the prompt about burning an overnight API budget, while A is off-topic; B also gives clear damage and stays under 20 words.",
+   "tokens": 2492
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 4432
+}
