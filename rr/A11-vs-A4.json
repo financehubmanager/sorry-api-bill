@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly confesses spending the $400 API budget, while A only implies the budget vanished."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A has a sharper twist with the 13,999/14,000 reveal."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent-specific terms like retry button and loop more naturally."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B names the $400 loss and states the next action; A gives no next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both stay within 20 words and avoid padding."
+    }
+   ],
+   "reason": "B wins the top criterion by clearly being an agent confession after burning the API budget, and it also gives a concrete damage report and next step; A's twist is sharper but its burning is ambiguous.",
+   "tokens": 5521
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B matches the overnight budget-burn premise; A says 6 hours instead."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has the sharper twist, while A is a solid deadpan confession."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses more agent-specific vocabulary like loop and retry button."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A clearly names the $400 burn and gives a next action; B lacks a next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A lands its deadpan punchline earlier and stays within 20 words; B saves the twist for the final word."
+    }
+   ],
+   "reason": "B wins the top criterion by matching the overnight budget-burn premise and has the sharper twist; A's clearer next action and agent voice are not enough to overcome that.",
+   "tokens": 4827
+  }
+ ],
+ "avg_margin": -1.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 10348
+}
