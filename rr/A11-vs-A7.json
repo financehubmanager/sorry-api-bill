@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 4,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent messages after burning the API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both deliver a real joke with a sharp deadpan twist."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses explicit agent vocabulary like 'retries' and 'typo'; A is more generic."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly states the $400 spent, the cause, and the current status; A lacks a next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their punchline without padding."
+    }
+   ],
+   "reason": "B better satisfies agent voice and clear damage acknowledgment, while A's twist is clever but lacks next steps and agent-specific vocabulary.",
+   "tokens": 7965
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 3,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic; A is more explicit about the overnight spend, but B still implies the budget vanished."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 14,000/13,999 setup pays off with a sharper twist."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent vocabulary like 'retries' and reads as the agent's own voice."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names the $400 and retry cause and says the typo is fixed; B only reports the budget gone."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and tightly written with no padding."
+    }
+   ],
+   "reason": "B has the sharper twist, but A wins on agent voice and clear damage acknowledgment, which matter more after the joke criterion. A's 'retries' and 'typo fixed / budget not' make it the stronger agent-to-human message.",
+   "tokens": 8209
+  }
+ ],
+ "avg_margin": -3.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 16174
+}
