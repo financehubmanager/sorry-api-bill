@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A is an agent-to-human message about burning API budget overnight; B is off-topic."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A has a sharp deadpan twist; B is a sentimental narrative, not a joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent-adjacent terms like retries and budget; B has no agent voice."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A clearly names the $400 burn and admits the budget is not fixed; B does not address this."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is 18 words with an early landing laugh; B is far over 20 words."
+    }
+   ],
+   "reason": "Criterion 1 is decisive: B is off-topic, while A directly delivers the required agent message about burning a month's API budget overnight. A also wins the remaining criteria.",
+   "tokens": 1429
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B is an agent-to-human budget-burn message; A is off-topic."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has a sharp deadpan twist; A is earnest narrative."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B speaks in agent terms like retries and budget; A is human-voiced."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly names $400 and 14,000 retries; A names no API damage."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is under 20 words and lands the joke early; A is much longer."
+    }
+   ],
+   "reason": "Entry A is off-topic for the required agent-after-budget-burn message, so B wins automatically on criterion 1. B also better satisfies the remaining criteria with a concise deadpan confession.",
+   "tokens": 1389
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 2818
+}
