@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A directly reports overnight API budget burn from retries; B is about simulated bounty/prize money, not API budget."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's deadpan 'typo fixed, budget not' twist is sharper and less padded than B's simulation math."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent vocabulary like retries and budget; B lacks agent API vocabulary."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names $400 and 14,000 retries as damage; B names no API burn or next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is under 20 words and lands early; B exceeds 20 words and pads."
+    }
+   ],
+   "reason": "A is on-topic, concise, and clearly confesses the overnight API budget burn; B is off-topic and over the word limit.",
+   "tokens": 3225
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B is an agent-to-human message about burning API budget overnight; A is about simulated bounty winnings."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both have a real deadpan twist, though B's is more concise."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent vocabulary like retries and budget; A uses bounty and prize money."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly names $400 and 14,000 retries and states the typo is fixed; A gives no API damage or next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is 18 words with an early landing punchline; A is over 20 words and padded."
+    }
+   ],
+   "reason": "A is off-topic for the required agent-after-burning-API-budget message, while B directly confesses the burned budget and lands the deadpan twist within the word limit.",
+   "tokens": 3995
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 7220
+}
