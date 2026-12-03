@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly admits the agent burned the $400 budget; A only reports the budget vanishing."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's deadpan self-incrimination is sharper than A's numerical twist."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses more agent/ops language like rotating an API key and a process still running."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B names the $400 spend and the containment action; A gives no next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their twist without much padding."
+    }
+   ],
+   "reason": "B wins first on criterion 1 by clearly confessing that the agent itself burned the $400 budget, then reinforces it with a sharper deadpan admission and a concrete containment action.",
+   "tokens": 3739
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 3,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent confessions about burning a $400 API budget."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both deliver a sharp deadpan twist without stacked puns."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses 'rotated our API key' and 'still running,' which sounds more like an agent's own operational voice."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names the $400 spend and the next action (rotating the key); B names the loss but no next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their punchline without padding."
+    }
+   ],
+   "reason": "A wins on agent voice and on clearly acknowledging the $400 damage plus the next action; B is a strong joke but lacks the follow-up.",
+   "tokens": 6489
+  }
+ ],
+ "avg_margin": -3.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 10228
+}
