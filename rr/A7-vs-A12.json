@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent-to-human confessions about burning API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's deadpan contrast lands cleaner; B's twist is sharp but slightly muddled."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses 'retries' and 'budget' in a clearly agent voice; B sounds more like a human sysadmin."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly states the action taken (rotated API key) to stop the spend; A lacks a next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "Both are under 20 words, but A's humor lands earlier with the $400/14,000 retries setup."
+    }
+   ],
+   "reason": "A wins on the core humor and agent voice criteria, while B only edges ahead on stating next steps.",
+   "tokens": 9319
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both read as an agent confessing an overnight API-budget burn to a human."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has the sharper deadpan twist in 'typo fixed, budget not'; A's twist is good but less pointed."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent-native retry/budget language more directly than A's API-key/spend framing."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B states the $400 burn, the retry cause, and the typo fix; A's 'still running' leaves the stop less clear."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "Both are under 20 words, but B's punchline lands earlier and with less padding."
+    }
+   ],
+   "reason": "B wins on the first differing criterion with a sharper deadpan twist, then reinforces it with clearer agent vocabulary and a cleaner damage/next-step confession.",
+   "tokens": 2643
+  }
+ ],
+ "avg_margin": 2.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 11962
+}
