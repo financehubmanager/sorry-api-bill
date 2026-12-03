@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 4,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent-to-human confessions about overnight API budget burn."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has the sharper deadpan twist in 'The typo is fixed. The budget is not.'"
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use agent-adjacent vocabulary like API budget, retries, and request/typo."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly names the $400 loss and the fixed typo, while A only says the budget is gone and offers a vague 'Probably.'"
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "Both are under 20 words, but B is cleaner and lands its punchline without the confusing '00' opening."
+    }
+   ],
+   "reason": "B wins because it gives a sharper deadpan twist and, more importantly, clearly acknowledges the $400 damage and what was fixed; A is on-topic but vaguer about the loss and next step.",
+   "tokens": 3599
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both read as agent-to-human post-budget-burn messages; neither is off-topic."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 'typo fixed / budget not' is a sharper deadpan twist than B's 'Probably'."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses more explicit agent/API vocabulary such as API, request, and retry."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names the $400 loss and states what changed; B lacks a clear nominal and concrete next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is 18 words and lands its twist cleanly; B is 19 and slightly padded."
+    }
+   ],
+   "reason": "A wins on the sharper deadpan twist and clearer damage accounting. B is more explicit with API vocabulary but vaguer about the loss and next step.",
+   "tokens": 2882
+  }
+ ],
+ "avg_margin": -3.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 6481
+}
