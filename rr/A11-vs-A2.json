@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 3,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent-to-human messages about burning the $400 API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both deliver a real deadpan joke/twist without stacked puns."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent-specific retry/failing-request language; A sounds more like generic budget checking."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly states the $400 budget is gone and gives a next-step confession; A omits what happens next."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are under 20 words and land their punchline without padding."
+    }
+   ],
+   "reason": "B wins first on criterion 3 because it speaks in a recognizable agent voice with retry language, and it also better satisfies criterion 4 by naming the $400 loss and a next step. A has a sharp twist, but it lacks the agent-specific vocabulary and follow-up.",
+   "tokens": 4054
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent messages about a $400 API budget disappearing overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has a sharper twist with the budget vanishing on the last check; A is deadpan but less sharp."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent-specific retry/failing-request language more clearly than B."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A states the $400 loss and a next step, though 'Probably' weakens it; B gives no next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "Both are under 20 words, but B's punchline lands more cleanly."
+    }
+   ],
+   "reason": "B's sharper twist on the budget vanishing on the final check beats A's deadpan confession, despite A's stronger agent vocabulary and clearer next-step acknowledgment.",
+   "tokens": 5020
+  }
+ ],
+ "avg_margin": -0.5,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 9074
+}
