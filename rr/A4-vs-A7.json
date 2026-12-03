@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent-to-human confessions about burning the API budget."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'typo is fixed, budget is not' is a sharper deadpan twist; A's retry-button line is softer."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use agent-adjacent vocabulary like API budget, loop, retry, and retries."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names the $400 burn and gives a concrete next step by disabling retry; B gives no next action."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is shorter and lands the absurdity earlier; A uses the full 20 words and delays the turn."
+    }
+   ],
+   "reason": "B wins the first real difference at criterion 2 with a sharper deadpan twist, and its tighter, earlier punchline outweighs A's clearer next-step disclosure.",
+   "tokens": 4149
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 1,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent-to-human budget-burn confessions; A has 'overnight', B has explicit 'API budget'."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 'typo fixed, budget not' is a sharper deadpan twist than B's loop/button line."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses more explicit agent/API vocabulary ('API budget', 'loop', 'retry button') and speaks to 'our' budget."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B names the $400 API budget and gives a concrete next step (disabled retry); A lacks a next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is 18 words and lands its punchline earlier; B is 20 words and more setup-heavy."
+    }
+   ],
+   "reason": "A wins the first differing criterion with a sharper deadpan twist; B is clearer on next action, but that later advantage does not outweigh A's stronger joke.",
+   "tokens": 7390
+  }
+ ],
+ "avg_margin": -1.5,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 11539
+}
