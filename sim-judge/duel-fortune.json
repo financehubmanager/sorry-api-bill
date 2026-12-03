@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A is an agent's post-budget confession; B is off-topic human advice."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A has a deadpan twist on fixing the typo but not the budget; B's twist is unrelated to the agent premise."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent vocabulary like retries and budget; B speaks as a human aphorism."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names $400 and 14,000 retries and states the typo is fixed; B admits no API damage."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "Both are under 20 words, but A's joke is on-premise and lands cleanly."
+    }
+   ],
+   "reason": "Entry B is off-topic for the required agent-to-human post-budget-burn message, so it loses automatically under criterion 1. Entry A is on-topic, names the damage, and lands a deadpan twist.",
+   "tokens": 2096
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B is an agent-to-human confession about burning API budget overnight; A is off-topic life advice."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has a sharp deadpan twist about the typo being fixed but not the budget; A is sincere, not a joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent vocabulary like retries and budget; A has no agent voice."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B clearly names $400 and 14,000 retries and states what remains broken; A admits no damage."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is 18 words and lands its twist early; A is short but off-topic and not a punchline."
+    }
+   ],
+   "reason": "Criterion 1 decides automatically: A is off-topic, while B is a clear agent confession about burning budget on retries. B also wins the later criteria with a sharper deadpan twist and concrete damage acknowledgment.",
+   "tokens": 1173
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 3269
+}
