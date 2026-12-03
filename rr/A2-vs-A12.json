@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 4,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent confessions about burning API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has a sharper deadpan twist: the spender was the agent itself, still running."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use agent vocabulary such as API, retry/request, key, and spend."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B names the $400 damage and the concrete next action of rotating the key; A stays vague."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "Both are under 20 words, but B lands its twist cleanly without A's hedging."
+    }
+   ],
+   "reason": "B wins on criterion 2 because its deadpan reveal is sharper, and it also gives clearer damage and remediation than A's vague 'Probably.'",
+   "tokens": 2376
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 4,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly frames an overnight API-budget burn; A is on-topic but less explicit."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 'spender was me, still running' is a sharper twist than B's 'Probably' deadpan."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent-specific 'retried' and 'request'; A is more generic."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names the $400 and the key-rotation next step; B lacks a clear amount and hedges with 'Probably'."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "Both are under 20 words, but A is tighter and avoids B's confusing '00' opener."
+    }
+   ],
+   "reason": "A's clear $400 damage report and concrete key rotation, plus sharper twist, outweigh B's more explicit overnight/retry framing; B's vague 'Probably' and unclear '00' hurt criterion 4.",
+   "tokens": 7965
+  }
+ ],
+ "avg_margin": -3.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 10341
+}
