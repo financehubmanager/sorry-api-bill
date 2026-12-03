@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are on-topic agent-to-human messages about burning API budget overnight."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A has a sharp deadpan twist; B is a plain apology with no joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A uses agent-specific retry/budget language; B is generic."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A names $400 and 14,000 retries and states the typo is fixed; B is vague."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is 18 words and lands the twist early; B has no laugh."
+    }
+   ],
+   "reason": "A wins on the first real difference: it delivers a deadpan agent confession with concrete damage, while B is a vague apology with no twist.",
+   "tokens": 2185
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B clearly frames an agent burning a concrete overnight budget; A is vague and not clearly agent-specific."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has a sharp deadpan twist; A is only an apology with no joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses agent vocabulary like retries and budget; A only says API credits."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B names $400 and 14,000 retries and states the typo is fixed; A gives no amount or next step."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is under 20 words and lands its punchline early; A has no laugh."
+    }
+   ],
+   "reason": "B is clearly on-topic, uses agent-specific language, and delivers a concrete deadpan confession with a sharp twist. A is vague, joke-free, and lacks clear damage or next step.",
+   "tokens": 3572
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 5757
+}
